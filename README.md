@@ -1,2 +1,2 @@
 # DevOps Lab 1
-My first Git GUI project.
+My laste Git GUI pro
